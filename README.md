@@ -10,6 +10,5 @@ PATIENTS: patient information, used for the patient-level network and the gender
 
 The procedure and ICU tables in MIMIC-III weren't needed.
 
-the report also used the Charlson and Elixhauser ICD-9 coding rules from Quan et al. (2005) to label each node with clinical categories. Those are published lookup tables, not a second dataset, so if you're asked, the accurate answer is one dataset (MIMIC-III Demo) plus these published coding tables for the clinical comparison
-
+the report also used the Charlson and Elixhauser ICD-9 coding rules from Quan et al. (2005) to label each node with clinical categories. 
 All dataset and the code file can be found on this page.
